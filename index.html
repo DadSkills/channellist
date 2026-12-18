@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>What's On</title>
+<meta name="description" content="A TV guide for your tablet: every channel's listings in a scrolling grid, what's on right now, and show details.">
+<meta name="theme-color" content="#0c1830">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="What's On">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/latin-700.css">
+<style>
+:root{color-scheme:dark;--bg:#0c1830;--bar:#0f1e3a;--panel:#15284d;--p:#1a3160;--p2:#24427c;--live:#2d5aa0;--ink:#eef3fb;--mute:#a3b4d2;--dim:#6f84a8;--line:rgba(190,210,255,.1);--red:#ff4b3a;--chw:212px;--rh:66px;--ppm:6px;--cond:'Barlow Condensed','Arial Narrow',sans-serif;--sans:Barlow,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{height:100%}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;background:var(--bg);color:var(--ink);font:16px/1.4 var(--sans);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+button,select,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;gap:16px;padding:10px 16px;background:var(--bar)}
+.brand{display:flex;align-items:center;gap:10px;font:700 28px/1 var(--cond);white-space:nowrap;letter-spacing:.01em}
+.brand i{width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red)}
+.days{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.days button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;background:var(--panel);color:var(--mute);font-weight:600}
+.days button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.clock{font:600 32px/1 var(--cond);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ib{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:0 16px 10px;background:var(--bar);border-bottom:1px solid var(--line)}
+.seg{display:flex;background:var(--panel);border-radius:12px;padding:3px}
+.seg button{min-height:40px;padding:0 16px;border-radius:9px;color:var(--mute);font-weight:600;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--p2);color:var(--ink)}
+.search{flex:1 1 160px;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 12px;border-radius:12px;background:var(--panel);color:var(--mute)}
+.search input{flex:1;background:none;border:0;outline:0;font-size:16px;color:var(--ink);-webkit-user-select:text;user-select:text}
+.go{min-height:46px;padding:0 18px;border-radius:12px;background:var(--red);color:#fff;font-weight:600;white-space:nowrap}
+.notice{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line);font-size:15px}
+.notice p{margin:0;flex:1 1 300px}
+.notice.warn{background:#ffe7e2;color:#3a0d07}
+.notice.warn .btn{background:#3a0d07;color:#fff}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;background:var(--p2);font-weight:600;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;white-space:nowrap}
+.btn.red{background:var(--red);color:#fff}
+@media (max-width:760px){.seg button{padding:0 12px}.go{padding:0 14px}.top{flex-wrap:wrap;gap:10px}.days{order:5;flex-basis:100%}.brand{font-size:24px}.clock{margin-left:auto;font-size:26px}}
+</style>
+<header class="top">
+  <div class="brand"><i></i>What's On</div>
+  <nav class="days" id="days" aria-label="Day"></nav>
+  <div class="clock" id="clock"></div>
+  <button class="ib" id="btnSet" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11M21 18h-1"/><circle cx="16" cy="6" r="2.2"/><circle cx="10" cy="12" r="2.2"/><circle cx="18" cy="18" r="2.2"/></svg></button>
+</header>
+<div class="bar">
+  <div class="seg" id="viewSeg"><button data-v="grid" aria-pressed="true">Guide</button><button data-v="now" aria-pressed="false">On now</button></div>
+  <div class="seg" id="filtSeg"><button data-f="all" aria-pressed="true">All</button><button data-f="fav" aria-pressed="false">Favorites</button></div>
+  <label class="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search channels or shows" autocomplete="off" aria-label="Search channels or shows"></label>
+  <button class="go" id="btnNow">Jump to now</button>
+</div>
+<div class="notice" id="notice" hidden></div>
+
+<style>
+main{flex:1;position:relative;min-height:0}
+.grid{position:absolute;inset:0;display:grid;grid-template-columns:var(--chw) minmax(0,1fr);grid-template-rows:38px minmax(0,1fr)}
+.corner{display:flex;align-items:center;padding:0 12px;background:var(--bar);border-bottom:1px solid var(--line);border-right:1px solid var(--line);font-size:14px;font-weight:600;color:var(--mute);white-space:nowrap;overflow:hidden}
+.ruler{position:relative;overflow:hidden;background:var(--bar);border-bottom:1px solid var(--line)}
+#rulerIn{position:relative;height:100%;will-change:transform}
+#rulerIn span{position:absolute;top:0;bottom:0;padding:10px 8px 0;border-left:1px solid var(--line);font-size:14px;color:var(--mute);white-space:nowrap}
+#nowtag{position:absolute;top:7px;transform:translateX(-50%);padding:3px 8px;border-radius:12px;background:var(--red);color:#fff;font:600 13px/1.1 var(--sans);font-style:normal;white-space:nowrap;z-index:1}
+.chcol{overflow-x:hidden;overflow-y:auto;scrollbar-width:none;background:var(--bar);border-right:1px solid var(--line);overscroll-behavior:contain}
+.chcol::-webkit-scrollbar{display:none}
+.ch{height:var(--rh);display:flex;align-items:center;gap:8px;padding:0 10px 0 2px;border-bottom:1px solid var(--line)}
+.star{flex:none;width:34px;height:44px;font-size:21px;line-height:1;color:var(--dim)}
+.star[aria-pressed=true]{color:var(--red)}
+.logo{position:relative;flex:none;width:42px;height:42px;border-radius:10px;display:grid;place-items:center;overflow:hidden;font:700 15px/1 var(--cond);color:#fff;letter-spacing:.02em}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:3px}
+.nm{font-weight:600;font-size:15px;line-height:1.15;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.nm small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.body{position:relative;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#lanes{position:relative;background-image:linear-gradient(to bottom,transparent calc(var(--rh) - 1px),var(--line) 0),linear-gradient(to right,var(--line) 1px,transparent 1px);background-size:100% var(--rh),calc(30 * var(--ppm)) 100%}
+.p{position:absolute;height:calc(var(--rh) - 7px);display:flex;flex-direction:column;justify-content:center;gap:2px;padding:5px 10px;border-radius:8px;background:var(--p);text-align:left;overflow:hidden}
+.p b{font:600 18px/1.15 var(--cond);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p b i{font-style:normal;color:var(--mute);font-size:14px}
+.p small{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p.live{background:var(--live)}
+.p.live small{color:#d6e4ff}
+.p.past{background:#122445;color:var(--dim)}
+.p.past small{color:var(--dim)}
+.p.hit{box-shadow:inset 0 0 0 2px var(--ink)}
+.p.dim{opacity:.3}
+.p:active{filter:brightness(1.25)}
+.tag{display:inline-block;margin-right:5px;padding:2px 5px;border-radius:4px;background:var(--red);color:#fff;font:600 11px/1.2 var(--sans);vertical-align:1px}
+.empty{position:absolute;left:0;background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(255,255,255,.03) 10px 20px)}
+#nowline{position:absolute;top:0;width:2px;margin-left:-1px;background:var(--red);box-shadow:0 0 10px var(--red);pointer-events:none}
+.msg{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);max-width:420px;padding:0 20px;text-align:center;color:var(--mute)}
+.loading{position:absolute;left:50%;top:14px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:24px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px;z-index:5;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.spin{width:16px;height:16px;border-radius:50%;border:2.5px solid currentColor;border-right-color:transparent;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(1turn)}}
+@media (max-width:760px){:root{--chw:128px}.nm small{display:none}.star{width:30px}.logo{width:34px;height:34px}}
+@media (max-width:480px){.logo{display:none}}
+</style>
+<main>
+  <section class="grid" id="grid">
+    <div class="corner" id="corner"></div>
+    <div class="ruler"><div id="rulerIn"></div></div>
+    <div class="chcol" id="chcol"><div id="chIn"></div></div>
+    <div class="body" id="body"><div id="lanes"></div></div>
+  </section>
+
+<style>
+.nowview{position:absolute;inset:0;overflow:auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px;align-content:start;overscroll-behavior:contain}
+.card{display:flex;flex-direction:column;gap:10px;padding:12px 14px 14px;border-radius:16px;background:var(--panel)}
+.card header{display:flex;align-items:center;gap:8px;margin-left:-8px}
+.card header .nm{font-size:16px}
+.card .now,.card .next{display:flex;flex-direction:column;gap:4px;text-align:left;width:100%}
+.lbl{font-size:13px;font-weight:600;color:var(--red);text-transform:none}
+.card .now b{font:700 24px/1.1 var(--cond)}
+.card small{font-size:14px;color:var(--mute)}
+.prog{height:6px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:4px}
+.prog i{display:block;height:100%;background:var(--red)}
+.card .next{flex-direction:row;align-items:baseline;gap:10px;padding-top:10px;border-top:1px solid var(--line);color:var(--mute)}
+.card .next b{font:600 18px/1.2 var(--cond);color:var(--ink);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.quiet{grid-column:1/-1;color:var(--mute);font-size:14px;margin:4px 2px}
+</style>
+  <section class="nowview" id="nowview" hidden></section>
+  <p class="msg" id="msg" hidden></p>
+  <div class="loading" id="loading" hidden><span class="spin"></span><span id="loadMsg">Loading listings…</span></div>
+</main>
+
+<style>
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:6px 16px;background:var(--bar);border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer a{color:var(--mute)}
+</style>
+<footer><span id="status">Starting…</span><span id="credit"></span></footer>
+
+<style>
+.modal{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:16px;background:rgba(3,8,20,.72)}
+.panel{position:relative;width:100%;max-width:760px;max-height:min(90dvh,960px);overflow:auto;padding:22px;border-radius:20px;background:var(--panel);-webkit-user-select:text;user-select:text}
+.panel .x{position:absolute;top:12px;right:12px;background:var(--p2)}
+.panel h2{margin:0 48px 6px 0;font:700 34px/1.05 var(--cond)}
+.panel h3{margin:24px 0 8px;font:700 22px/1.1 var(--cond)}
+.panel hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.det{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;align-items:start}
+.det.noimg{grid-template-columns:minmax(0,1fr)}
+.poster{width:100%;border-radius:12px;background:var(--p)}
+.eye{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--red)}
+.ep{margin:0 0 8px;font-size:17px;color:var(--mute)}
+.when{margin:0 0 12px;font-size:17px;font-weight:600}
+.when span{font-weight:400;color:var(--mute);margin-left:8px}
+.gen{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.gen span{padding:4px 10px;border-radius:14px;background:var(--p2);font-size:13px}
+.sum{margin:0 0 12px;line-height:1.55;max-width:62ch}
+.panel a{color:#9cc3ff}
+.later{list-style:none;margin:0;padding:0}
+.later li{display:flex;gap:14px;padding:8px 0;border-top:1px solid var(--line)}
+.later li span{width:76px;flex:none;color:var(--mute)}
+@media (max-width:560px){.det{grid-template-columns:110px minmax(0,1fr);gap:14px}.panel{padding:18px}.panel h2{font-size:28px}}
+.set section{padding:4px 0 8px}
+.hint{margin:4px 0 12px;font-size:14px;color:var(--mute);line-height:1.5}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.row input[type=url]{flex:1 1 260px;min-height:46px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:16px;-webkit-user-select:text;user-select:text}
+.tg{display:flex;align-items:center;gap:12px;min-height:46px;cursor:pointer}
+.tg input{width:22px;height:22px;flex:none;accent-color:var(--red)}
+.fld{display:flex;flex-direction:column;gap:6px;margin:10px 0;font-size:14px;color:var(--mute)}
+.fld select{min-height:46px;padding:0 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:16px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0}
+.stat{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.stat.err{color:#ffb3a8}
+.ghost{background:transparent;box-shadow:inset 0 0 0 1.5px var(--p2)}
+</style>
+<div class="modal" id="det" hidden><div class="panel" role="dialog" aria-modal="true" aria-label="Show details"><button class="ib x" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="detBody"></div></div></div>
+
+<div class="modal" id="set" hidden><div class="panel set" role="dialog" aria-modal="true" aria-labelledby="setH">
+  <button class="ib x" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h2 id="setH">Settings</h2>
+  <section>
+    <h3>Every channel in your lineup</h3>
+    <p class="hint">Load a full guide in XMLTV format to see every channel your cable, satellite or antenna service carries. In the US and Canada, Schedules Direct sells complete lineups for any ZIP or postal code, and an XMLTV grabber program turns them into a guide file. IPTV services usually give you an XMLTV link. A file named guide.xml placed next to this app loads by itself.</p>
+    <div class="row"><input id="xmlUrl" type="url" inputmode="url" placeholder="Link to guide.xml or guide.xml.gz" autocomplete="off" aria-label="Guide link"><button class="btn red" id="xmlLoad">Load link</button></div>
+    <div class="row"><label class="btn ghost" for="xmlFile">Choose a guide file</label><input id="xmlFile" type="file" accept=".xml,.gz,.xmltv,text/xml,application/xml,application/gzip" hidden><button class="btn ghost" id="xmlClear">Remove guide</button></div>
+    <p class="stat" id="xmlStat"></p>
+  </section>
+  <section>
+    <h3>Free automatic listings</h3>
+    <label class="tg"><input type="checkbox" id="auto"> Show free listings from TVmaze</label>
+    <p class="hint">No setup needed. Covers series on major networks; most news, sports, movies and local stations are missing.</p>
+    <div class="chips" id="regions">
+      <label class="tg"><input type="checkbox" value="US"> United States</label>
+      <label class="tg"><input type="checkbox" value="CA"> Canada</label>
+      <label class="tg"><input type="checkbox" value="MX"> Mexico</label>
+    </div>
+    <label class="tg"><input type="checkbox" id="web"> Include new episodes on streaming services</label>
+    <label class="fld">Air times
+      <select id="air">
+        <option value="local">Same clock time as listed (Eastern and Pacific viewers)</option>
+        <option value="central">US networks one hour earlier (Central and Mountain viewers)</option>
+        <option value="exact">Live with the network's home time zone</option>
+      </select>
+    </label>
+  </section>
+  <section>
+    <h3>Display</h3>
+    <div class="fld">Guide size<div class="seg" id="zoomSeg"><button data-z="s">Compact</button><button data-z="m">Normal</button><button data-z="l">Large</button></div></div>
+    <label class="fld">Channel order
+      <select id="sort"><option value="pop">Lineup order, then most popular</option><option value="az">A to Z</option></select>
+    </label>
+    <label class="tg"><input type="checkbox" id="wake"> Keep the screen on while the guide is open</label>
+    <div class="row"><button class="btn ghost" id="fs">Full screen</button><button class="btn ghost" id="clearFav">Clear favorites</button></div>
+  </section>
+</div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MIN=60000,HOUR=60*MIN;
+const startOfDay=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const fmtT=t=>new Date(t).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+const mb=n=>(n/1048576).toFixed(n<10485760?1:0)+' MB';
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const REGION={US:'US',CA:'Canadian',MX:'Mexican'};
+
+/* ---------- settings ---------- */
+const tz=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){return''}})();
+const home=/^America\/(Vancouver|Edmonton|Dawson_Creek|Fort_Nelson|Creston|Whitehorse|Dawson|Yellowknife|Inuvik|Cambridge_Bay|Winnipeg|Regina|Swift_Current|Rankin_Inlet|Resolute|Toronto|Montreal|Nipigon|Thunder_Bay|Rainy_River|Iqaluit|Pangnirtung|Atikokan|Halifax|Glace_Bay|Moncton|Goose_Bay|St_Johns|Blanc-Sablon)$/.test(tz)?'CA':/^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana)$/.test(tz)?'MX':'US';
+const central=/^America\/(Chicago|Denver|Boise|Phoenix|Edmonton|Dawson_Creek|Fort_Nelson|Creston|Winnipeg|Regina|Swift_Current|Yellowknife|Inuvik|Cambridge_Bay|Rankin_Inlet|Menominee|Indiana\/(Knox|Tell_City)|North_Dakota\/\w+)$/.test(tz);
+const KEY='whatson.v1';
+const DEF={regions:home==='MX'?['MX','US']:['US','CA'],auto:true,web:false,air:central?'central':'local',xmlUrl:'',zoom:'m',sort:'pop',favs:[],wake:false,tip:true};
+let S;try{S={...DEF,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){S={...DEF}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* ---------- small IndexedDB store for a loaded guide ---------- */
+const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{const r=indexedDB.open('whatson',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}));
+  const tx=async(mode,fn)=>{const db=await open();return new Promise((res,rej)=>{const t=db.transaction('kv',mode);const q=fn(t.objectStore('kv'));t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})};
+  return{get:k=>tx('readonly',s=>s.get(k)).catch(()=>null),set:(k,v)=>tx('readwrite',s=>s.put(v,k)).catch(()=>{}),del:k=>tx('readwrite',s=>s.delete(k)).catch(()=>{})}})();
+
+/* ---------- state ---------- */
+let day=startOfDay(new Date()),view='grid',filter='all',query='';
+let chans=new Map(),byCh=new Map(),shown=[],xml=null,sample=false,stamp=0,autoErr=null,token=0,dirty=false;
+const cache=new Map();
+const ZOOM={s:[4,54],m:[6,66],l:[8,84]};let PPM=6,RH=66;
+function applyZoom(){[PPM,RH]=ZOOM[S.zoom]||ZOOM.m;const r=document.documentElement.style;r.setProperty('--ppm',PPM+'px');r.setProperty('--rh',RH+'px')}
+
+/* ---------- free listings: TVmaze ---------- */
+async function getJSON(url,tries=3){const r=await fetch(url);if(r.status===429&&tries){await sleep(2500);return getJSON(url,tries-1)}if(r.status===404)return[];if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+function tvm(path){if(!cache.has(path))cache.set(path,getJSON('https://api.tvmaze.com'+path).catch(e=>{cache.delete(path);throw e}));return cache.get(path)}
+async function loadAuto(d){
+  const dates=[-1,0,1].map(n=>ymd(addDays(d,n))),jobs=[];
+  for(const c of S.regions)for(const x of dates)jobs.push(tvm(`/schedule?country=${c}&date=${x}`));
+  if(S.web)for(const x of dates)jobs.push(tvm(`/schedule/web?date=${x}`));
+  const res=await Promise.allSettled(jobs),ok=res.filter(r=>r.status==='fulfilled');
+  if(!ok.length)throw (res[0]&&res[0].reason)||new Error('offline');
+  return ok.flatMap(r=>Array.isArray(r.value)?r.value:[]);
+}
+function fromTvm(items,d0,d1){
+  const seen=new Set(),out=[],ch=new Map();
+  for(const it of items){
+    if(!it||seen.has(it.id))continue;seen.add(it.id);
+    const sh=it.show||(it._embedded&&it._embedded.show);if(!sh)continue;
+    const net=sh.network||sh.webChannel;if(!net)continue;
+    const web=!sh.network,cc=(net.country&&net.country.code)||'';
+    if(cc&&!S.regions.includes(cc))continue;
+    let s;
+    if(it.airtime&&!web&&S.air!=='exact'){s=new Date(`${it.airdate}T${it.airtime}:00`).getTime();if(S.air==='central'&&cc==='US')s-=HOUR}
+    else s=Date.parse(it.airstamp);
+    if(!isFinite(s))continue;
+    const e=s+(it.runtime||sh.averageRuntime||sh.runtime||30)*MIN;
+    if(e<=d0||s>=d1)continue;
+    const id=(web?'w':'n')+net.id;
+    let c=ch.get(id);if(!c)ch.set(id,c={id,name:net.name,src:web?'web':'tv',cc,w:0});
+    c.w+=sh.weight||0;
+    const img=(it.image&&it.image.medium)||(sh.image&&sh.image.medium)||'';
+    out.push({ch:id,s,e,t:sh.name,ep:it.name&&it.name!==sh.name?it.name:'',sn:it.season,en:it.number,img,sum:it.summary||sh.summary||'',html:true,g:sh.genres||[],r:(it.rating&&it.rating.average)||(sh.rating&&sh.rating.average)||null,surl:sh.url||''});
+  }
+  return{ch,out};
+}
+
+/* ---------- full lineups: XMLTV ---------- */
+const ENT={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"};
+const ent=s=>s.indexOf('&')<0?s:s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi,(m,g)=>{g=g.toLowerCase();if(ENT[g])return ENT[g];try{return String.fromCodePoint(g[1]==='x'?parseInt(g.slice(2),16):+g.slice(1))}catch(e){return m}});
+const clean=s=>ent(s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')).trim();
+const attr=(a,n)=>{const m=a.match(new RegExp('\\b'+n+'\\s*=\\s*(?:"([^"]*)"|\'([^\']*)\')'));return m?ent(m[1]!=null?m[1]:m[2]):''};
+const RX={};
+const tags=(b,n)=>{const r=RX[n]||(RX[n]=new RegExp('<'+n+'\\b([^>]*)>([\\s\\S]*?)</'+n+'>','g'));r.lastIndex=0;const out=[];let m;while((m=r.exec(b)))out.push({a:m[1],v:clean(m[2])});return out};
+const one=(b,n)=>{const t=tags(b,n);return t.length?t[0].v:''};
+const iconOf=b=>{const m=b.match(/<icon\b[^>]*\bsrc\s*=\s*"([^"]*)"/);return m?ent(m[1]):''};
+function xt(v){const m=/^(\d{4})(\d\d)(\d\d)(\d\d)?(\d\d)?(\d\d)?\s*([+-]\d{4})?/.exec(v||'');if(!m)return NaN;const[,Y,Mo,D,h='0',mi='0',se='0',z]=m;if(!z)return new Date(+Y,Mo-1,+D,+h,+mi,+se).getTime();const off=(z[0]==='-'?-1:1)*(+z.slice(1,3)*60+ +z.slice(3,5));return Date.UTC(+Y,Mo-1,+D,+h,+mi,+se)-off*MIN}
+const isNum=s=>/^\d+([.-]\d+)?$/.test(s);
+function parseXMLTV(txt){
+  const channels=[],idx=new Map();
+  const addCh=(id,name,num,icon)=>{idx.set(id,channels.length);channels.push({id:'x:'+id,name:name||id,num:num||'',icon:icon||'',src:'xml',order:channels.length,w:0})};
+  for(const m of txt.matchAll(/<channel\b([^>]*)>([\s\S]*?)<\/channel>/g)){
+    const id=attr(m[1],'id');if(!id||idx.has(id))continue;
+    const names=tags(m[2],'display-name').map(x=>x.v).filter(Boolean);
+    const lcn=one(m[2],'lcn');
+    addCh(id,names.find(n=>!isNum(n))||names[0],names.find(isNum)||(isNum(lcn)?lcn:''),iconOf(m[2]));
+  }
+  const t0=startOfDay(new Date()),lo=+addDays(t0,-1),hi=+addDays(t0,9),progs=[];
+  for(const m of txt.matchAll(/<programme\b([^>]*)>([\s\S]*?)<\/programme>/g)){
+    const a=m[1],b=m[2],s=xt(attr(a,'start'));
+    if(!isFinite(s)||s>=hi)continue;
+    const st=xt(attr(a,'stop')),e=isFinite(st)&&st>s?st:s+30*MIN;
+    if(e<=lo)continue;
+    const cid=attr(a,'channel');if(!idx.has(cid))addCh(cid);
+    let sn,en;
+    for(const x of tags(b,'episode-num')){
+      const sys=attr(x.a,'system');
+      if(sys==='xmltv_ns'){const p=x.v.split('.'),A=parseInt(p[0]),B=parseInt(p[1]);if(!isNaN(A))sn=A+1;if(!isNaN(B))en=B+1}
+      else if(sys==='onscreen'&&sn==null){const q=x.v.match(/S(\d+)\s*E(\d+)/i);if(q){sn=+q[1];en=+q[2]}}
+    }
+    progs.push({ch:'x:'+cid,s,e,t:one(b,'title')||'Untitled',ep:one(b,'sub-title'),sn,en,img:iconOf(b),sum:one(b,'desc'),g:tags(b,'category').map(x=>x.v).filter((v,i,A)=>v&&A.indexOf(v)===i).slice(0,4),live:/<live\s*\/?>/.test(b),nw:/<new\s*\/?>/.test(b)});
+  }
+  return{channels,progs};
+}
+async function bytesToText(buf){
+  if(buf[0]===0x1f&&buf[1]===0x8b){
+    if(!('DecompressionStream' in window))throw new Error('this browser can\'t open .gz files; use the uncompressed .xml guide');
+    return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  }
+  return new TextDecoder().decode(buf);
+}
+async function fetchBytes(url,onp){
+  const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw new Error('the server answered '+r.status);
+  const total=+r.headers.get('content-length')||0;
+  if(!r.body)return new Uint8Array(await r.arrayBuffer());
+  const rd=r.body.getReader(),parts=[];let n=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;onp&&onp(n,total)}
+  const out=new Uint8Array(n);let o=0;for(const p of parts){out.set(p,o);o+=p.length}return out;
+}
+function xmlBusy(msg,err){const el=$('#xmlStat');el.textContent=msg;el.classList.toggle('err',!!err);if(!err)loading(true,msg);else loading(false)}
+function xmlStatus(){const el=$('#xmlStat');el.classList.remove('err');el.textContent=xml?`Loaded ${xml.channels.length.toLocaleString()} channels and ${xml.progs.length.toLocaleString()} shows from ${xml.name} (${new Date(xml.at).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})})`:'No guide loaded.'}
+async function useXml(bytes,name){
+  xmlBusy('Reading the guide…');
+  const text=await bytesToText(bytes);await sleep(30);
+  const r=parseXMLTV(text);
+  if(!r.channels.length&&!r.progs.length)throw new Error('no channels or shows were found; is it an XMLTV guide?');
+  xml={name,at:Date.now(),...r};idb.set('xmltv',xml);xmlStatus();loading(false);await build();
+}
+async function loadXmlUrl(url){
+  xmlBusy('Downloading the guide…');
+  try{const bytes=await fetchBytes(url,(n,t)=>xmlBusy(`Downloading the guide… ${mb(n)}${t?' of '+mb(t):''}`));await useXml(bytes,url.split('/').pop()||url)}
+  catch(e){xmlBusy(e instanceof TypeError?'Couldn\'t download that link. Many servers don\'t let other websites read their files. Put guide.xml on the same site as this app, or choose the file instead.':'Couldn\'t load that guide: '+e.message,true)}
+}
+async function loadXmlFile(f){
+  if(!f)return;xmlBusy('Opening '+f.name+'…');
+  try{await useXml(new Uint8Array(await f.arrayBuffer()),f.name)}catch(e){xmlBusy('Couldn\'t read that file: '+e.message,true)}
+}
+async function probe(){
+  if(S.xmlUrl||xml||!/^https?:/.test(location.protocol))return;
+  for(const u of['guide.xml.gz','guide.xml']){
+    try{const r=await fetch(u,{method:'HEAD',cache:'no-cache'});if(r.ok&&!/html/.test(r.headers.get('content-type')||'')){S.xmlUrl=new URL(u,location.href).href;save();return loadXmlUrl(S.xmlUrl)}}catch(e){}
+  }
+}
+
+/* ---------- sample listings (only when nothing can load) ---------- */
+function makeSample(d0,d1){
+  const C=[['Metro 2','news'],['Harbour 4','mix'],['Prairie 7','mix'],['Summit 9','mix'],['Field Sports','sport'],['Cinema One','movie'],['Kids Corner','kids'],['Docs Plus','doc'],['Home & Garden','home'],['Laugh Track','comedy'],['Weather Now','wx'],['Music Box','music']];
+  const T={news:['City at Six','Night Desk','First Light','Midday Report','The Briefing'],sport:['Rink Report','Overtime','Game Night Live','Fan Zone','Curling Weekly'],movie:['The Long Harbour','Midnight Ferry','Glass Orchard','Three Winters','North of Nowhere'],kids:['Pip and Moss','Rocket Garden','Ollie\'s Workshop','Puzzle Bay'],doc:['Deep North','How Bridges Stand','Tidal','Wild Prairie'],home:['Fix It Saturday','Small Kitchen','Backyard Rescue','Open House'],comedy:['Cul-de-sac','Night Shift Diner','The Landlady','Office Hours'],wx:['Your Forecast','Storm Watch'],music:['Live at the Legion','Vinyl Hour','Countdown 40']};
+  T.mix=['City at Six','Case Files','Northern Clinic','Frontier Station','Cul-de-sac','Deep North','Night Desk'];
+  const D={news:[30,60],sport:[120,180],movie:[120,105],kids:[30],doc:[60],home:[30,60],comedy:[30],wx:[30],music:[60],mix:[30,60,60]};
+  const G={news:'News',sport:'Sports',movie:'Movie',kids:'Children',doc:'Documentary',home:'Home',comedy:'Comedy',wx:'Weather',music:'Music',mix:'Drama'};
+  let seed=(d0/HOUR)|0;const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff};
+  const ch=[],out=[];
+  C.forEach(([name,k],i)=>{
+    const id='s'+i;ch.push({id,name,src:'sample',order:i,w:0});
+    let t=d0;
+    while(t<d1){const dur=D[k][Math.floor(rnd()*D[k].length)],title=T[k][Math.floor(rnd()*T[k].length)];const series=k!=='movie'&&k!=='sport'&&k!=='wx';
+      out.push({ch:id,s:t,e:t+dur*MIN,t:title,ep:'',sn:series?1+Math.floor(rnd()*6):undefined,en:series?1+Math.floor(rnd()*20):undefined,g:[G[k]],sum:'Sample listing.',live:k==='sport'&&rnd()>.5});t+=dur*MIN}
+  });
+  return{ch,out};
+}
+
+/* ---------- build the day ---------- */
+function loading(on,msg){$('#loading').hidden=!on;if(msg)$('#loadMsg').textContent=msg}
+function group(list){
+  const m=new Map();
+  for(const p of list){let a=m.get(p.ch);if(!a)m.set(p.ch,a=[]);a.push({...p,de:p.e,alts:null})}
+  for(const[k,a]of m){
+    a.sort((x,y)=>x.s-y.s||y.e-x.e);const out=[];
+    for(const p of a){const last=out[out.length-1];
+      if(last&&p.s===last.s){if(p.t!==last.t)(last.alts||(last.alts=[])).push(p);continue}
+      if(last&&p.s<last.de)last.de=p.s;out.push(p)}
+    m.set(k,out);
+  }
+  return m;
+}
+async function build(){
+  const my=++token,d0=+day,d1=+addDays(day,1);
+  loading(true,'Loading listings…');
+  const ch=new Map();let list=[];autoErr=null;
+  if(xml){for(const c of xml.channels)ch.set(c.id,{...c});for(const p of xml.progs)if(p.e>d0&&p.s<d1)list.push(p)}
+  if(S.auto&&S.regions.length){try{const r=fromTvm(await loadAuto(day),d0,d1);for(const[k,c]of r.ch)if(!ch.has(k))ch.set(k,c);list=list.concat(r.out)}catch(e){autoErr=e}}
+  if(my!==token)return;
+  sample=!xml&&!!autoErr;
+  if(sample){const r=makeSample(d0,d1);for(const c of r.ch)ch.set(c.id,c);list=r.out}
+  chans=ch;byCh=group(list);stamp=Date.now();
+  loading(false);notices();render();
+}
+
+/* ---------- channel order & filters ---------- */
+const match=(p,q)=>(p.t+' '+(p.ep||'')).toLowerCase().includes(q);
+function visible(){
+  const fav=new Set(S.favs),q=query.trim().toLowerCase();
+  let arr=[...chans.values()];
+  arr.sort((a,b)=>(fav.has(b.id)-fav.has(a.id))||(S.sort==='az'?a.name.localeCompare(b.name):((a.order??1e6)-(b.order??1e6))||(b.w-a.w)||a.name.localeCompare(b.name)));
+  if(filter==='fav')arr=arr.filter(c=>fav.has(c.id));
+  if(q)arr=arr.filter(c=>c.name.toLowerCase().includes(q)||(byCh.get(c.id)||[]).some(p=>match(p,q)));
+  return arr;
+}
+const HUES=['#2f6fd6','#7a4fd0','#c2473c','#1d8a8a','#b5762a','#3f8f4f','#c24f8a','#5868a8','#2a8fc4','#9a5a2a'];
+function logo(c){
+  let h=0;for(const ch of c.name)h=(h*31+ch.charCodeAt(0))|0;
+  const w=c.name.replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(Boolean);
+  const init=c.num||(w.length>1?w.slice(0,3).map(x=>x[0]).join(''):(w[0]||'?').slice(0,3)).toUpperCase();
+  return`<span class="logo" style="background:${HUES[Math.abs(h)%HUES.length]}">${esc(init)}${c.icon?`<img src="${esc(c.icon)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span>`;
+}
+function star(c,fav){const f=fav.has(c.id);return`<button class="star" data-fav="${esc(c.id)}" aria-pressed="${f}" aria-label="${f?'Remove from':'Add to'} favorites: ${esc(c.name)}">${f?'★':'☆'}</button>`}
+function subOf(c){if(!(byCh.get(c.id)||[]).length)return'No listings today';return c.src==='web'?'Streaming':c.src==='sample'?'Sample':c.num?'':c.cc||''}
+function tagsOf(p){return(p.live?'<span class="tag">LIVE</span>':'')+(p.nw?'<span class="tag">NEW</span>':'')}
+
+/* ---------- guide grid ---------- */
+function renderGrid(){
+  const d0=+day,d1=+addDays(day,1),now=Date.now(),q=query.trim().toLowerCase(),fav=new Set(S.favs);
+  const W=Math.round((d1-d0)/MIN*PPM),X=t=>Math.round((t-d0)/MIN*PPM);
+  const rows=visible();shown=[];
+  $('#chIn').innerHTML=rows.map(c=>{const s=subOf(c);return`<div class="ch">${star(c,fav)}${logo(c)}<span class="nm">${esc(c.name)}${s?`<small>${esc(s)}</small>`:''}</span></div>`}).join('');
+  const parts=[];
+  rows.forEach((c,i)=>{
+    const a=byCh.get(c.id)||[],top=i*RH;
+    if(!a.length){parts.push(`<div class="empty" style="top:${top}px;height:${RH-1}px;width:${W}px"></div>`);return}
+    const cm=q&&c.name.toLowerCase().includes(q);
+    for(const p of a){
+      const l=X(Math.max(p.s,d0)),w=X(Math.min(p.de,d1))-l-3;if(w<3)continue;
+      const k=shown.push(p)-1,cls=p.de<=now?' past':p.s<=now?' live':'',hit=q&&!cm?(match(p,q)?' hit':' dim'):'';
+      const ep=p.ep?' · '+esc(p.ep):p.sn?` · S${p.sn}${p.en?' E'+p.en:''}`:'';
+      parts.push(`<button class="p${cls}${hit}" data-k="${k}" style="left:${l+1}px;top:${top+3}px;width:${w}px" aria-label="${esc(p.t)}, ${esc(fmtT(p.s))}">${w>26?`<b>${esc(p.t)}${p.alts?` <i>+${p.alts.length}</i>`:''}</b>`:''}${w>90?`<small>${tagsOf(p)}${esc(fmtT(p.s))}${ep}</small>`:''}</button>`);
+    }
+  });
+  const L=$('#lanes');L.style.width=W+'px';L.style.height=rows.length*RH+'px';L.innerHTML=parts.join('')+'<div id="nowline"></div>';
+  bels=[...L.querySelectorAll('.p')];bx=bels.map(e=>[parseFloat(e.style.left),parseFloat(e.style.left)+parseFloat(e.style.width)]);
+  let r='';for(let t=d0;t<d1;t+=30*MIN)r+=`<span style="left:${X(t)}px">${esc(fmtT(t))}</span>`;
+  const R=$('#rulerIn');R.style.width=W+'px';R.innerHTML=r+'<em id="nowtag"></em>';
+  $('#corner').textContent=day.toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'});
+  placeNow();padCh();fixTitles();
+  emptyMsg(rows.length);
+}
+function placeNow(){
+  const d0=+day,now=Date.now(),on=now>=d0&&now<+addDays(day,1),x=Math.round((now-d0)/MIN*PPM);
+  const nl=$('#nowline'),nt=$('#nowtag');
+  if(nl){nl.hidden=!on;nl.style.left=x+'px';nl.style.height=$('#lanes').style.height}
+  if(nt){nt.hidden=!on;nt.style.left=x+'px';nt.textContent=fmtT(now)}
+}
+let bels=[],bx=[],raf=0;
+function fixTitles(){raf=0;const x=$('#body').scrollLeft;for(let i=0;i<bels.length;i++){const[l,r]=bx[i];const want=l<x&&r-x>60?Math.round(Math.min(x-l,r-l-60)):0;if(want!==(bels[i]._pad||0)){bels[i].style.paddingLeft=want?want+10+'px':'';bels[i]._pad=want}}}
+function padCh(){const b=$('#body');$('#chIn').style.paddingBottom=(b.offsetHeight-b.clientHeight)+'px'}
+function emptyMsg(n){
+  const m=$('#msg');
+  if(n){m.hidden=true;return}
+  m.hidden=false;
+  m.textContent=query?'No channels or shows match your search.':filter==='fav'?'No favorites yet. Tap the star next to a channel to add it here.':'No listings to show. Open Settings to turn on free listings or add a full guide.';
+}
+function jumpNow(smooth){
+  const t0=startOfDay(new Date());
+  if(+day!==+t0){day=t0;renderDays();build().then(()=>jumpNow(smooth));return}
+  if(view!=='grid')return;
+  const now=Date.now(),snap=now-(now%(30*MIN));
+  $('#body').scrollTo({left:Math.max(0,Math.round((snap-+day)/MIN*PPM)-30*PPM),behavior:smooth?'smooth':'auto'});
+}
+
+/* ---------- on now ---------- */
+function renderNow(){
+  const now=Date.now(),fav=new Set(S.favs),rows=visible(),cards=[];let quiet=0;shown=[];
+  for(const c of rows){
+    const a=byCh.get(c.id)||[],cur=a.find(p=>p.s<=now&&now<p.de),nx=a.find(p=>p.s>now);
+    if(!cur&&!nx){quiet++;continue}
+    let h=`<article class="card"><header>${star(c,fav)}${logo(c)}<span class="nm">${esc(c.name)}</span></header>`;
+    if(cur){const k=shown.push(cur)-1,pct=Math.min(100,Math.max(0,(now-cur.s)/(cur.e-cur.s)*100)),left=Math.max(1,Math.round((cur.e-now)/MIN));
+      h+=`<button class="now" data-k="${k}"><span class="lbl">Now</span><b>${esc(cur.t)}</b><small>${tagsOf(cur)}${esc(fmtT(cur.s))} – ${esc(fmtT(cur.e))}${cur.ep?' · '+esc(cur.ep):''}</small><span class="prog" style="width:100%"><i style="width:${pct.toFixed(1)}%"></i></span><small>${left} min left</small></button>`}
+    else h+=`<p class="lbl" style="margin:0">Nothing listed right now</p>`;
+    if(nx){const k=shown.push(nx)-1;h+=`<button class="next" data-k="${k}"><span>${esc(fmtT(nx.s))}</span><b>${esc(nx.t)}</b></button>`}
+    cards.push([cur?0:1,h+'</article>']);
+  }
+  cards.sort((x,y)=>x[0]-y[0]);
+  $('#nowview').innerHTML=cards.map(x=>x[1]).join('')+(quiet&&cards.length?`<p class="quiet">${quiet} more channel${quiet>1?'s have':' has'} nothing listed for the rest of today.</p>`:'');
+  emptyMsg(cards.length);
+  if(!cards.length&&rows.length){$('#msg').textContent='Nothing else is listed for today.'}
+}
+
+function render(){
+  if(view==='grid')renderGrid();else renderNow();
+  const n=chans.size,src=[xml?'your guide':'',S.auto&&!sample&&S.regions.length?'TVmaze':''].filter(Boolean);
+  $('#status').textContent=sample?`Sample listings · ${n} channels`:`${n.toLocaleString()} channels · updated ${fmtT(stamp)}${autoErr&&xml&&S.auto?' · free listings unavailable':''}`;
+  $('#credit').innerHTML=src.includes('TVmaze')?'Free listings from <a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> (CC BY-SA)':'';
+}
+function notices(){
+  const n=$('#notice');let h='',warn=false;
+  if(sample){warn=true;h='<p><b>Sample listings.</b> This copy can\'t reach the listings service, so it\'s showing made-up shows. Open the app from its web address in your tablet\'s browser to see real listings.</p>'}
+  else if(!xml&&!(S.auto&&S.regions.length))h='<p>No listings are turned on.</p><button class="btn" data-openset>Open settings</button>';
+  else if(!xml&&S.tip)h=`<p>These free listings cover series on major ${S.regions.map(r=>REGION[r]).join(', ')} networks. To see every channel in your lineup, add a full guide.</p><button class="btn red" data-openset>Add a full guide</button><button class="ib" data-dismiss aria-label="Hide this message"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`;
+  n.className='notice'+(warn?' warn':'');n.innerHTML=h;n.hidden=!h;
+}
+
+/* ---------- details ---------- */
+const plain=(p)=>{const h=p.sum||'';if(!h)return'';if(!p.html)return h;try{return new DOMParser().parseFromString(h,'text/html').body.textContent.trim()}catch(e){return h.replace(/<[^>]+>/g,'')}};
+function dayName(t){const d=startOfDay(t),t0=startOfDay(new Date()),n=Math.round((d-t0)/864e5);return n===0?'Today':n===1?'Tomorrow':n===-1?'Yesterday':d.toLocaleDateString([],{weekday:'long',month:'short',day:'numeric'})}
+function openDetails(p){
+  if(!p)return;
+  const c=chans.get(p.ch)||{name:''},now=Date.now();
+  const later=(byCh.get(p.ch)||[]).filter(x=>x.s>=p.de).slice(0,4);
+  const one=x=>{
+    const st=x.s<=now&&now<x.e?'<span class="tag" style="margin-left:10px">ON NOW</span>':'';
+    const se=x.sn?`Season ${x.sn}${x.en?', episode '+x.en:''}`:'';
+    const sum=plain(x);
+    return`<div class="det${x.img?'':' noimg'}">${x.img?`<img class="poster" src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">`:''}<div>
+      <p class="eye">${esc(c.name)} · ${esc(dayName(x.s))}</p><h2>${esc(x.t)}</h2>
+      ${se||x.ep?`<p class="ep">${esc([se,x.ep].filter(Boolean).join(' · '))}</p>`:''}
+      <p class="when">${esc(fmtT(x.s))} – ${esc(fmtT(x.e))}<span>${Math.round((x.e-x.s)/MIN)} min</span>${st}${x.live?'<span class="tag" style="margin-left:6px">LIVE</span>':''}${x.nw?'<span class="tag" style="margin-left:6px">NEW</span>':''}</p>
+      ${x.g&&x.g.length?`<p class="gen">${x.g.map(g=>`<span>${esc(g)}</span>`).join('')}</p>`:''}
+      ${x.r?`<p class="sum">Rated ${esc(x.r)} out of 10 on TVmaze</p>`:''}
+      ${sum?`<p class="sum">${esc(sum)}</p>`:''}
+      ${x.surl?`<p><a href="${esc(x.surl)}" target="_blank" rel="noopener">Show page on TVmaze</a></p>`:''}
+    </div></div>`};
+  $('#detBody').innerHTML=[p,...(p.alts||[])].map(one).join('<hr>')+(later.length?`<h3>Later on ${esc(c.name)}</h3><ul class="later">${later.map(x=>`<li><span>${esc(fmtT(x.s))}</span>${esc(x.t)}</li>`).join('')}</ul>`:'');
+  openModal('#det');
+}
+
+/* ---------- modals ---------- */
+let lastFocus=null;
+function openModal(id){lastFocus=document.activeElement;const m=$(id);m.hidden=false;m.querySelector('.panel').scrollTop=0;const x=m.querySelector('[data-close]');x&&x.focus()}
+function closeModal(m){m.hidden=true;if(m.id==='set'&&dirty){dirty=false;build()}lastFocus&&lastFocus.focus&&lastFocus.focus()}
+function openSettings(){
+  $('#auto').checked=S.auto;$('#web').checked=S.web;$('#air').value=S.air;$('#sort').value=S.sort;$('#wake').checked=S.wake;$('#xmlUrl').value=S.xmlUrl;
+  $$('#regions input').forEach(i=>i.checked=S.regions.includes(i.value));
+  $$('#zoomSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===S.zoom));
+  xmlStatus();openModal('#set');
+}
+
+/* ---------- favorites, wake lock, clock ---------- */
+function toggleFav(id){const i=S.favs.indexOf(id);if(i<0)S.favs.push(id);else S.favs.splice(i,1);save();render()}
+let lock=null;
+async function wake(on){try{if(on&&!lock&&navigator.wakeLock){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>{lock=null})}else if(!on&&lock){await lock.release();lock=null}}catch(e){}}
+function clock(){$('#clock').textContent=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}
+function renderDays(){
+  const t0=startOfDay(new Date());
+  $('#days').innerHTML=[0,1,2,3,4,5,6].map(n=>{const d=addDays(t0,n),l=n===0?'Today':n===1?'Tomorrow':d.toLocaleDateString([],{weekday:'short',day:'numeric'});return`<button data-d="${n}" aria-pressed="${+d===+day}">${esc(l)}</button>`}).join('');
+}
+function setView(v){
+  view=v;$('#grid').hidden=v!=='grid';$('#nowview').hidden=v!=='now';
+  $$('#viewSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+  const t0=startOfDay(new Date());
+  if(v==='now'&&+day!==+t0){day=t0;renderDays();build();return}
+  render();if(v==='grid')jumpNow();
+}
+
+/* ---------- events ---------- */
+const body=$('#body'),chcol=$('#chcol'),rin=$('#rulerIn');let src='b';
+body.addEventListener('scroll',()=>{rin.style.transform=`translateX(${-body.scrollLeft}px)`;if(src==='b')chcol.scrollTop=body.scrollTop;if(!raf)raf=requestAnimationFrame(fixTitles)},{passive:true});
+chcol.addEventListener('scroll',()=>{if(src==='c')body.scrollTop=chcol.scrollTop},{passive:true});
+for(const ev of['pointerdown','wheel','touchstart']){body.addEventListener(ev,()=>src='b',{passive:true});chcol.addEventListener(ev,()=>src='c',{passive:true})}
+addEventListener('resize',padCh);
+
+$('#days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;day=addDays(startOfDay(new Date()),+b.dataset.d);renderDays();if(view==='now'&&+b.dataset.d!==0){view='grid';$('#grid').hidden=false;$('#nowview').hidden=true;$$('#viewSeg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='grid'))}build()});
+$('#viewSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
+$('#filtSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;$$('#filtSeg button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{query=e.target.value;render()},160)});
+$('#btnNow').addEventListener('click',()=>{if(view!=='grid')setView('grid');jumpNow(true)});
+$('#btnSet').addEventListener('click',openSettings);
+const pick=e=>{const f=e.target.closest('[data-fav]');if(f){toggleFav(f.dataset.fav);return}const b=e.target.closest('[data-k]');if(b)openDetails(shown[+b.dataset.k])};
+$('#lanes').addEventListener('click',pick);$('#chIn').addEventListener('click',pick);$('#nowview').addEventListener('click',pick);
+$('#notice').addEventListener('click',e=>{if(e.target.closest('[data-openset]'))openSettings();if(e.target.closest('[data-dismiss]')){S.tip=false;save();notices()}});
+document.addEventListener('click',e=>{const m=e.target.closest('.modal');if(m&&(e.target===m||e.target.closest('[data-close]')))closeModal(m)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$$('.modal:not([hidden])').forEach(closeModal)});
+$('#set').addEventListener('change',e=>{
+  const t=e.target;
+  if(t.id==='auto'){S.auto=t.checked;dirty=true}
+  else if(t.id==='web'){S.web=t.checked;dirty=true}
+  else if(t.id==='air'){S.air=t.value;dirty=true}
+  else if(t.closest('#regions')){S.regions=$$('#regions input').filter(i=>i.checked).map(i=>i.value);dirty=true}
+  else if(t.id==='sort'){S.sort=t.value;render()}
+  else if(t.id==='wake'){S.wake=t.checked;wake(S.wake)}
+  else if(t.id==='xmlFile'){loadXmlFile(t.files[0]);t.value=''}
+  save();
+});
+$('#zoomSeg').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const mid=(body.scrollLeft+body.clientWidth/2)/PPM;
+  S.zoom=b.dataset.z;save();applyZoom();$$('#zoomSeg button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();
+  body.scrollLeft=mid*PPM-body.clientWidth/2;
+});
+$('#xmlLoad').addEventListener('click',()=>{const u=$('#xmlUrl').value.trim();if(!u)return;S.xmlUrl=u;save();loadXmlUrl(u)});
+$('#xmlUrl').addEventListener('keydown',e=>{if(e.key==='Enter')$('#xmlLoad').click()});
+$('#xmlClear').addEventListener('click',()=>{xml=null;S.xmlUrl='';save();idb.del('xmltv');$('#xmlUrl').value='';xmlStatus();build()});
+$('#clearFav').addEventListener('click',()=>{S.favs=[];save();render()});
+$('#fs').addEventListener('click',()=>{const d=document,el=d.documentElement;try{if(d.fullscreenElement||d.webkitFullscreenElement)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const r=(el.requestFullscreen||el.webkitRequestFullscreen).call(el);r&&r.catch&&r.catch(()=>{})}}catch(e){}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){clock();placeNow();if(S.wake)wake(true)}});
+
+/* ---------- timers ---------- */
+let lastDay=+startOfDay(new Date()),ticks=0;
+setInterval(()=>{
+  clock();placeNow();ticks++;
+  const t0=+startOfDay(new Date());
+  if(t0!==lastDay){const was=+day===lastDay;lastDay=t0;renderDays();if(was){day=new Date(t0);build();return}}
+  if(view==='now'&&ticks%3===0)renderNow();
+  if(view==='grid'&&ticks%15===0)renderGrid();
+  if(ticks%540===0){cache.clear();if(S.xmlUrl)loadXmlUrl(S.xmlUrl);else build()}
+},20000);
+
+/* ---------- start ---------- */
+applyZoom();renderDays();clock();
+(async()=>{
+  xml=(await idb.get('xmltv'))||null;
+  await build();jumpNow();
+  if(S.xmlUrl&&(!xml||Date.now()-xml.at>6*HOUR))loadXmlUrl(S.xmlUrl);else probe();
+  if(S.wake)wake(true);
+})();
+}
+</script>
+</body>
+</html>
